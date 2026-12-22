@@ -10,6 +10,8 @@ Grant Lavell Whitmer III · Windstorm Labs, The Windstorm Institute · Fort Ann,
 
 **Zenodo**: [10.5281/zenodo.20041991](https://doi.org/10.5281/zenodo.20041991) · **Current version: v0.3.1** (May 2026)
 
+**Website article**: [windstorminstitute.org/articles/c8-clarification-note](https://windstorminstitute.org/articles/c8-clarification-note)
+
 **Companion to:** [Paper 11 — Gravitational Entropy Escrow](https://github.com/Windstorm-Institute/gravitational-entropy-escrow) ([10.5281/zenodo.20031931](https://doi.org/10.5281/zenodo.20031931))
 
 ---
